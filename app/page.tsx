@@ -108,7 +108,7 @@ export default function Home() {
               href={p.demo ?? p.github}
               target="_blank"
               rel="noopener noreferrer"
-              className={`group relative flex min-h-[280px] flex-col justify-between overflow-hidden rounded-3xl border-2 border-[#F5F5F0]/15 p-5 md:min-h-[320px] md:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#D7FF3A] hover:bg-[#D7FF3A] hover:text-black ${i === 0 ? 'md:col-span-2' : ''}`}
+              className={`group relative flex min-h-[280px] flex-col justify-between overflow-hidden rounded-3xl border-2 border-[#F5F5F0]/15 p-5 md:min-h-[320px] md:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#D7FF3A] hover:bg-[#D7FF3A] hover:text-black ${i === 0 || (i === projects.length - 1 && projects.length % 2 === 0) ? 'md:col-span-2' : ''}`}
             >
               <div className="flex items-start justify-between text-xs uppercase">
                 <span>{String(i + 1).padStart(2, '0')} / {p.status}</span>

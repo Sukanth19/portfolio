@@ -54,6 +54,42 @@ export const projects: Project[] = [
     visual: 'canvas'
   },
   {
+    id: 'gamgam',
+    title: 'gamgam',
+    tagline: 'Game recs and lore, no spoilers',
+    description: 'A game recommender and lore Q&A built on RAG and Gemini. Like a few games and it explains what to play next. Ask about the lore and it answers from the wikis, with citations, and only up to where you\'ve played.',
+    technology: [
+      'Python',
+      'Gemini API',
+      'ChromaDB',
+      'SQLite FTS5',
+      'Streamlit',
+      'IGDB API'
+    ],
+    features: [
+      'Taste-vector recommendations from your liked and disliked games, with Gemini explaining each pick',
+      'Lore Q&A over ~5k wiki chunks from Hollow Knight, Outer Wilds, Witcher 3 and Portal 2',
+      'Hybrid retrieval: BM25 and vector search fused with reciprocal rank fusion',
+      'Grounded answers with checked citations, and an honest "I don\'t know" when the wiki doesn\'t cover it',
+      'Spoiler control: lore filtered by how far you\'ve played, flagging what gets revealed later',
+      'Intent router that works out which game you mean before answering'
+    ],
+    challenges: [
+      'Calibrating a similarity threshold so it refuses instead of making things up',
+      'Wikis that don\'t mark spoilers, so progress had to come from other signals',
+      'Title look-alikes polluting recommendations (Outer Wilds vs The Outer Worlds)',
+      'Staying inside free-tier API limits by embedding locally'
+    ],
+    learned: [
+      'Retrieval-augmented generation end to end',
+      'Hybrid search and rank fusion',
+      'Embeddings and vector databases',
+      'Evaluating LLM answers instead of eyeballing them'
+    ],
+    status: 'BUILDING',
+    visual: 'archive'
+  },
+  {
     id: 'adhd',
     title: 'A.D.H.D',
     tagline: 'Where do students actually go?',
@@ -95,43 +131,43 @@ export const projects: Project[] = [
   {
     id: 'jamr',
     title: 'jamr.io',
-    tagline: 'Real-time music matchmaking',
-    description: 'Matches people by Spotify listening taste and drops them into live rooms that link to Spotify Jams.',
+    tagline: 'Find your people by what they play',
+    description: 'Music chat rooms for people with similar taste. Pick your genres, get rooms ranked by how well they match you, chat in real time and listen together through a shared Spotify Jam. Self-hosted on an Azure VM.',
     technology: [
-      'Next.js',
-      'TypeScript',
       'FastAPI',
-      'PostgreSQL',
-      'Redis',
-      'WebSockets',
       'Socket.IO',
+      'PostgreSQL',
+      'SQLAlchemy',
       'Spotify API',
-      'scikit-learn'
+      'JavaScript',
+      'Caddy',
+      'Azure'
     ],
     features: [
-      'Real-time taste-based matching algorithm',
-      'Live Spotify Jam room integration',
-      'WebSocket-powered connections',
-      'Music preference analysis using ML',
-      'Redis-backed session management',
-      'Scalable matching queue system'
+      'Username/password accounts (scrypt-hashed) or Spotify login, sessions in HTTP-only cookies',
+      'Rooms ranked by genre match, with close genres (hip-hop and R&B) counting partially',
+      'Shows which of your Spotify top artists the people in each room also love',
+      'Real-time chat over Socket.IO with presence and join/leave notices',
+      'Share a Spotify Jam link so the whole room listens together',
+      'Roles and moderation: mods, admins and one overseer, with a control panel for suspensions'
     ],
     challenges: [
-      'Real-time WebSocket state synchronization across users',
-      'Designing efficient matching algorithm with taste similarity scoring',
-      'Handling Spotify API rate limits and token refresh',
-      'Building responsive queue system for concurrent matches',
-      'Implementing graceful fallback for connection failures'
+      'Spotify dev-mode apps cap at 5 users and dropped genre data, so accounts and genre picking had to stand on their own',
+      'Keeping chat, presence and Jam links in sync across everyone in a room',
+      'A role hierarchy where nobody can moderate someone who outranks them',
+      'Encrypting Spotify tokens at rest and rate limiting chat',
+      'Deploying the app, PostgreSQL and Caddy (auto HTTPS) on a single B1s VM with daily backups'
     ],
     learned: [
-      'Real-time system architecture patterns',
-      'ML-based recommendation systems',
-      'WebSocket protocol and state management',
-      'API integration and rate limiting strategies',
-      'Redis data structures for real-time applications'
+      'Real-time apps with python-socketio on FastAPI',
+      'Designing around third-party API limits',
+      'Database migrations with Alembic',
+      'Property-based testing with Hypothesis',
+      'Linux server deployment: systemd, reverse proxy, TLS, backups'
     ],
-    status: 'ACTIVE',
+    status: 'LIVE',
     github: 'https://github.com/Sukanth19/jamr.io',
+    demo: 'https://jamr.indiasouthcentral.cloudapp.azure.com',
     visual: 'audio'
   },
   {
@@ -216,5 +252,39 @@ export const projects: Project[] = [
     github: 'https://github.com/Sukanth19/eidothea',
     demo: 'https://eidothea.indiasouthcentral.cloudapp.azure.com',
     visual: 'archive'
+  },
+  {
+    id: 'evolution-arena',
+    title: 'Evolution Arena',
+    tagline: 'Natural selection in a petri dish',
+    description: 'Design a species with 30 trait points, release it into a petri-dish ecosystem, and watch it mutate, adapt or go extinct. Runs in the browser, no build step.',
+    technology: [
+      'JavaScript',
+      'Canvas',
+      'HTML',
+      'CSS',
+      'GitHub Pages'
+    ],
+    features: [
+      'Six heritable traits: speed, size, aggression, vision, armor, fertility',
+      'Offspring inherit traits with small mutations, so lineages drift over generations',
+      'Hunters, foragers and fleeing prey, all from simple per-creature behaviour',
+      'Ecosystem mode with migrating wild species, and a two-minute duel mode',
+      'Click any creature to compare its evolved traits against its founder'
+    ],
+    challenges: [
+      'Balancing trait costs so no single build wins every time',
+      'Density pressure so one species can\'t own the dish forever',
+      'Keeping the simulation core DOM-free so it can be balance-tested headlessly in node'
+    ],
+    learned: [
+      'Agent-based simulation and emergent behaviour',
+      'Game balance through energy budgets and trade-offs',
+      'Canvas rendering and a fixed-step main loop'
+    ],
+    status: 'LIVE',
+    github: 'https://github.com/Sukanth19/evolution-arena',
+    demo: 'https://sukanth19.github.io/evolution-arena/',
+    visual: 'canvas'
   }
 ]
