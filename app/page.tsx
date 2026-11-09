@@ -5,6 +5,7 @@ import { technologies } from '@/data/technologies'
 import { socials, emailUrl, resumePath } from '@/data/socials'
 import { GitHubActivity } from '@/components/poster/GitHubActivity'
 import { LabGrid } from '@/components/poster/LabGrid'
+import { Motion } from '@/components/fx/Motion'
 
 const NAME = 'SUKANTH'
 const links = socials.filter(s => s.showInConnect && s.url.startsWith('http'))
@@ -32,7 +33,7 @@ const quirks = ['build', 'break', 'understand', 'rebuild', 'arch btw', 'neovim',
 function SectionTitle({ children, index }: { children: React.ReactNode; index: string }) {
   return (
     <div className="mb-8 flex items-end justify-between gap-4">
-      <h2 className="font-[family-name:var(--display)] text-5xl uppercase leading-[0.85] sm:text-6xl md:text-8xl">
+      <h2 data-fx="title" className="font-[family-name:var(--display)] text-5xl uppercase leading-[0.85] sm:text-6xl md:text-8xl">
         {children}
         <span className="text-[#D7FF3A]">*</span>
       </h2>
@@ -44,6 +45,7 @@ function SectionTitle({ children, index }: { children: React.ReactNode; index: s
 export default function Home() {
   return (
     <main className="min-h-screen">
+      <Motion />
 
       {/* Floating nav: bottom-centre on phones, top-right on desktop */}
       <nav className="fixed bottom-4 left-1/2 -translate-x-1/2 md:left-auto md:translate-x-0 z-50 flex gap-1 rounded-full bg-black p-1 text-xs uppercase text-[#F5F5F0] md:bottom-auto md:right-8 md:top-6">
@@ -108,6 +110,7 @@ export default function Home() {
               href={p.demo ?? p.github}
               target="_blank"
               rel="noopener noreferrer"
+              data-fx="card"
               className={`group relative flex min-h-[280px] flex-col justify-between overflow-hidden rounded-3xl border-2 border-[#F5F5F0]/15 p-5 md:min-h-[320px] md:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#D7FF3A] hover:bg-[#D7FF3A] hover:text-black ${i === 0 || (i === projects.length - 1 && projects.length % 2 === 0) ? 'md:col-span-2' : ''}`}
             >
               <div className="flex items-start justify-between text-xs uppercase">
@@ -163,7 +166,7 @@ export default function Home() {
           </div>
           <dl>
             {facts.map(f => (
-              <div key={f.label} className="grid grid-cols-3 gap-4 border-t border-[#F5F5F0]/15 py-3 text-sm">
+              <div key={f.label} data-fx="row" className="grid grid-cols-3 gap-4 border-t border-[#F5F5F0]/15 py-3 text-sm">
                 <dt className="uppercase opacity-60">{f.label}</dt>
                 <dd className="col-span-2">
                   {f.href ? (
@@ -192,6 +195,7 @@ export default function Home() {
           {technologies.map((t, i) => (
             <span
               key={t.name}
+              data-fx="pill"
               className="rounded-full border-2 border-[#F5F5F0]/20 px-4 py-2 text-sm transition-all hover:border-[#D7FF3A] hover:bg-[#D7FF3A] hover:text-black"
               style={{ transform: `rotate(${((i * 37) % 7) - 3}deg)` }}
             >
