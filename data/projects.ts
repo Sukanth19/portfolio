@@ -87,6 +87,7 @@ export const projects: Project[] = [
       'Evaluating LLM answers instead of eyeballing them'
     ],
     status: 'BUILDING',
+    github: 'https://github.com/Sukanth19/gamgam',
     visual: 'archive'
   },
   {
