@@ -204,8 +204,9 @@ export const projects: Project[] = [
       'Kotlin Coroutines and Flow',
       'Property-based testing with Kotest'
     ],
-    status: 'BUILDING',
+    status: 'LIVE',
     github: 'https://github.com/Sukanth19/velto',
+    demo: 'https://github.com/Sukanth19/velto/releases/latest',
     visual: 'terminal'
   },
   {
