@@ -255,37 +255,40 @@ export const projects: Project[] = [
     visual: 'archive'
   },
   {
-    id: 'evolution-arena',
-    title: 'Evolution Arena',
-    tagline: 'Natural selection in a petri dish',
-    description: 'Design a species with 30 trait points, release it into a petri-dish ecosystem, and watch it mutate, adapt or go extinct. Runs in the browser, no build step.',
+    id: 'midas',
+    title: 'Midas',
+    tagline: 'Your money, all in one place',
+    description: 'An Android app for tracking spending, planning purchases, running a weekly grocery list, keeping on top of rent and bills, and seeing where your money goes. Everything stays on your phone: no accounts, no cloud, no tracking.',
     technology: [
-      'JavaScript',
-      'Canvas',
-      'HTML',
-      'CSS',
-      'GitHub Pages'
+      'Kotlin',
+      'Jetpack Compose',
+      'Material 3',
+      'Room',
+      'Glance',
+      'WorkManager'
     ],
     features: [
-      'Six heritable traits: speed, size, aggression, vision, armor, fertility',
-      'Offspring inherit traits with small mutations, so lineages drift over generations',
-      'Hunters, foragers and fleeing prey, all from simple per-creature behaviour',
-      'Ecosystem mode with migrating wild species, and a two-minute duel mode',
-      'Click any creature to compare its evolved traits against its founder'
+      'Dashboard with budget progress, per-day allowance, projected month-end spend and upcoming bills',
+      'Buy list and reusable weekly grocery list that log real spending when you tick things off',
+      'Weekly, monthly or yearly bills with reminders, and per-category budgets with warnings',
+      'Insights: month-over-month, savings rate, 6-month trend and animated Canvas charts',
+      'Separate workspaces for yourself, roommates or trips, each with its own budget and currency',
+      'Home screen widgets for spending, a tickable grocery checklist, bills and quick add'
     ],
     challenges: [
-      'Balancing trait costs so no single build wins every time',
-      'Density pressure so one species can\'t own the dish forever',
-      'Keeping the simulation core DOM-free so it can be balance-tested headlessly in node'
+      'Recurring bills that stay on the 31st after short months and handle leap years',
+      'Storing all money as whole minor units so totals never pick up floating-point errors',
+      'Widget previews that work across Android 8 to 15+, rendered from layouts by a Robolectric test'
     ],
     learned: [
-      'Agent-based simulation and emergent behaviour',
-      'Game balance through energy budgets and trade-offs',
-      'Canvas rendering and a fixed-step main loop'
+      'Jetpack Compose and Material You theming',
+      'Room, DataStore and MVVM with a hand-written dependency container',
+      'Glance widgets and WorkManager background reminders',
+      'Signed release builds and APK publishing through GitHub Actions'
     ],
     status: 'LIVE',
-    github: 'https://github.com/Sukanth19/evolution-arena',
-    demo: 'https://sukanth19.github.io/evolution-arena/',
-    visual: 'canvas'
+    github: 'https://github.com/Sukanth19/midas',
+    demo: 'https://github.com/Sukanth19/midas/releases/latest',
+    visual: 'market'
   }
 ]
