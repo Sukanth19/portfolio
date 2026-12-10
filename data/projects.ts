@@ -175,34 +175,36 @@ export const projects: Project[] = [
     id: 'velto',
     title: 'Velto',
     tagline: 'The to-do app that decides for you',
-    description: 'An Android to-do app that picks your next task for you, then starts a focus timer in one tap.',
+    description: 'An Android productivity app that picks your next task and starts a focus timer in one tap. It learns how long your tasks really take, locks the apps that eat your day until you focus, and keeps habits, a journal and a weekly review in one place.',
     technology: [
       'Kotlin',
       'Jetpack Compose',
-      'Material 3',
+      'Material 3 Expressive',
       'Room',
       'Hilt',
       'WorkManager',
+      'Glance',
       'Kotest'
     ],
     features: [
-      'Decision engine that scores tasks by urgency, importance, effort and energy',
-      '"Just Start" mode: picks the best task, starts a Pomodoro timer and enters focus mode in one tap',
-      'Distraction-free focus screen',
-      'Home screen widgets built with Glance',
-      'Offline-first storage with Room and DataStore'
+      '"Just Start": ranks tasks by urgency, importance, effort and energy, then starts a focus session on the best one',
+      'Learns your estimates ("you usually take 1.6x your estimate") and shrinks tasks you keep dodging into a two-minute first step',
+      'App limits: apps lock when their daily time runs out, and you earn minutes back by focusing or sitting through a short breather',
+      'Live focus timer on the lock screen and as an Android 16 Live Update chip, with generated brown noise, rain or cafe sounds',
+      'Habits, journal, week in review, XP and a plant that grows as you level up',
+      'Google Calendar sync for due dates, eight home screen widgets, and habit sync with pupdr'
     ],
     challenges: [
       'Turning fuzzy task attributes into a single, sensible recommendation',
-      'Keeping the flow down to one tap with zero decisions',
-      'Structuring the app with MVVM and Clean Architecture',
-      'Property-based testing for the recommendation logic'
+      'Tracking app usage reliably enough to lock an app mid-session without losing track of it',
+      'Keeping calendar events in step with tasks as they move or get deleted, with no Google sign-in',
+      'Letting only pupdr and Midas talk to Velto, checked by package name and signing certificate'
     ],
     learned: [
-      'Native Android development with Jetpack Compose',
-      'Dependency injection with Hilt',
-      'Kotlin Coroutines and Flow',
-      'Property-based testing with Kotest'
+      'Native Android development with Jetpack Compose and Material 3 Expressive',
+      'Usage stats, overlays and Live Updates on modern Android',
+      'Dependency injection with Hilt and Clean Architecture use cases',
+      'Property-based testing with Kotest and Robolectric screenshot tests in CI'
     ],
     status: 'LIVE',
     github: 'https://github.com/Sukanth19/velto',
@@ -259,7 +261,7 @@ export const projects: Project[] = [
     id: 'midas',
     title: 'Midas',
     tagline: 'Your money, all in one place',
-    description: 'An Android app for tracking spending, planning purchases, running a weekly grocery list, keeping on top of rent and bills, and seeing where your money goes. Everything stays on your phone: no accounts, no cloud, no tracking.',
+    description: 'An Android app for tracking spending, splitting costs with roommates, planning purchases, keeping on top of rent and bills, and seeing where your money is heading. Everything stays on your phone: no accounts, no cloud, no tracking.',
     technology: [
       'Kotlin',
       'Jetpack Compose',
@@ -269,16 +271,17 @@ export const projects: Project[] = [
       'WorkManager'
     ],
     features: [
-      'Dashboard with budget progress, per-day allowance, projected month-end spend and upcoming bills',
-      'Buy list and reusable weekly grocery list that log real spending when you tick things off',
-      'Weekly, monthly or yearly bills with reminders, and per-category budgets with warnings',
-      'Insights: month-over-month, savings rate, 6-month trend and animated Canvas charts',
-      'Separate workspaces for yourself, roommates or trips, each with its own budget and currency',
-      'Home screen widgets for spending, a tickable grocery checklist, bills and quick add'
+      'Dashboard with budget progress, safe-to-spend per day, upcoming bills and a 30-day cash-flow forecast',
+      'Imports SBI bank statements, sorts them into categories and spots repeating payments',
+      'Shared workspaces for roommates or trips: who paid, even splits, settle-up and a WhatsApp summary',
+      'Buy list and weekly grocery list that log real spending when you tick things off',
+      'Recurring bills with reminders, per-category budgets, insights and animated Canvas charts',
+      'Home screen widgets, automatic daily backups to a folder, and a link with pupdr for gym spending'
     ],
     challenges: [
       'Recurring bills that stay on the 31st after short months and handle leap years',
       'Storing all money as whole minor units so totals never pick up floating-point errors',
+      'Settle-up maths that keeps balances exact across many people and partial payments',
       'Widget previews that work across Android 8 to 15+, rendered from layouts by a Robolectric test'
     ],
     learned: [
@@ -291,5 +294,39 @@ export const projects: Project[] = [
     github: 'https://github.com/Sukanth19/midas',
     demo: 'https://github.com/Sukanth19/midas/releases/latest',
     visual: 'market'
+  },
+  {
+    id: 'pupdr',
+    title: 'pupdr',
+    tagline: 'Gym log that talks to the rest of my apps',
+    description: 'An Android gym tracker with an 870+ exercise library that works offline. Build routines, log every set, track water, creatine and protein, and see your volume and estimated 1RM over time. It syncs habits with Velto and gym spending with Midas.',
+    technology: [
+      'Kotlin',
+      'Jetpack Compose',
+      'Material 3',
+      'Room',
+      'DataStore'
+    ],
+    features: [
+      'Offline library of 870+ exercises with muscle and equipment filters and step-by-step instructions',
+      'Routines, per-set weight and reps pre-filled from last time, streaks and sessions per week',
+      'Daily habits for water, creatine and protein, plus a food log with macro bars and a calorie donut',
+      'Reports by day, week, month or year: volume, sets per muscle, best weight and estimated 1RM, exported as CSV',
+      'Talks to Velto (habits tick off in both apps) and Midas (low on whey goes straight to the buy list)'
+    ],
+    challenges: [
+      'Letting three separate apps share data with no account or cloud',
+      'Locking that link down to my own apps by package name and pinned signing certificate, both ways',
+      'Keeping the build inside a memory cap on a laptop (capped Gradle heap, in-process Kotlin compiler)'
+    ],
+    learned: [
+      'Cross-app communication and signature checks on Android',
+      'Bundling and searching a large offline dataset with Room',
+      'Shared design language across apps: pill navigation, expressive motion, themed icons'
+    ],
+    status: 'LIVE',
+    github: 'https://github.com/Sukanth19/pupdr',
+    demo: 'https://github.com/Sukanth19/pupdr/releases/latest',
+    visual: 'terminal'
   }
 ]
