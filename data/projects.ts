@@ -189,10 +189,11 @@ export const projects: Project[] = [
     features: [
       '"Just Start": ranks tasks by urgency, importance, effort and energy, then starts a focus session on the best one',
       'Learns your estimates ("you usually take 1.6x your estimate") and shrinks tasks you keep dodging into a two-minute first step',
-      'App limits: apps lock when their daily time runs out, and you earn minutes back by focusing or sitting through a short breather',
+      'App limits with weekend limits and quiet hours: apps lock when their time runs out, a countdown floats over them in the last five minutes, and each unlock gets smaller through the day',
+      'Type "gym tomorrow 7am" and it reads the date and time out of the title; alarms ring until the task is done, and reminders fire when you arrive at a saved place',
       'Live focus timer on the lock screen and as an Android 16 Live Update chip, with generated brown noise, rain or cafe sounds',
       'Habits, journal, week in review, XP and a plant that grows as you level up',
-      'Google Calendar sync for due dates, eight home screen widgets, and habit sync with pupdr'
+      'Google Calendar sync for due dates and alarms, redesigned home screen widgets, and habit sync with pupdr'
     ],
     challenges: [
       'Turning fuzzy task attributes into a single, sensible recommendation',
@@ -208,7 +209,7 @@ export const projects: Project[] = [
     ],
     status: 'LIVE',
     github: 'https://github.com/Sukanth19/velto',
-    demo: 'https://github.com/Sukanth19/velto/releases/latest',
+    demo: 'https://suks.vercel.app/#velto',
     visual: 'terminal'
   },
   {
@@ -292,7 +293,7 @@ export const projects: Project[] = [
     ],
     status: 'LIVE',
     github: 'https://github.com/Sukanth19/midas',
-    demo: 'https://github.com/Sukanth19/midas/releases/latest',
+    demo: 'https://suks.vercel.app/#midas',
     visual: 'market'
   },
   {
@@ -326,7 +327,7 @@ export const projects: Project[] = [
     ],
     status: 'LIVE',
     github: 'https://github.com/Sukanth19/pupdr',
-    demo: 'https://github.com/Sukanth19/pupdr/releases/latest',
+    demo: 'https://suks.vercel.app/#pupdr',
     visual: 'terminal'
   }
 ]

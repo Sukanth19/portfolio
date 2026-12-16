@@ -11,6 +11,9 @@ const NAME = 'SUKANTH'
 const links = socials.filter(s => s.showInConnect && s.url.startsWith('http'))
 const discord = socials.find(s => s.id === 'discord')
 
+const APPS_SITE = 'https://suks.vercel.app'
+const apps = projects.filter(p => p.demo?.startsWith(APPS_SITE))
+
 const nav = [
   { href: '#work', label: 'work' },
   { href: '#about', label: 'about' },
@@ -129,6 +132,39 @@ export default function Home() {
               </div>
             </a>
           ))}
+        </div>
+
+        {/* Download site for the Android apps */}
+        <div data-fx="card" className="mt-4 grid gap-6 overflow-hidden rounded-3xl bg-[#D7FF3A] p-5 text-black md:grid-cols-[1fr_auto] md:items-end md:p-8">
+          <div className="min-w-0">
+            <p className="text-xs uppercase">(android) three apps, one page</p>
+            <a
+              href={APPS_SITE}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group mt-3 block break-words font-[family-name:var(--display)] text-4xl uppercase leading-[0.9] transition-opacity hover:opacity-70 sm:text-6xl md:text-7xl"
+            >
+              get the <span className="whitespace-nowrap">apps <span className="inline-block transition-transform duration-300 group-hover:rotate-45">↗</span></span>
+            </a>
+            <p className="mt-3 max-w-lg text-sm">
+              velto, midas and pupdr talk to each other, so they live together. latest apks, changelogs and qr codes at{' '}
+              <a href={APPS_SITE} target="_blank" rel="noopener noreferrer" className="underline decoration-2 underline-offset-4 hover:no-underline">
+                suks.vercel.app
+              </a>
+              .
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2 text-sm uppercase">
+            {apps.map(a => (
+              <a
+                key={a.id}
+                href={`${APPS_SITE}/download/${a.id}`}
+                className="rounded-full bg-black px-5 py-3 text-[#D7FF3A] transition-transform hover:-rotate-3"
+              >
+                {a.title} .apk ↓
+              </a>
+            ))}
+          </div>
         </div>
       </section>
 
