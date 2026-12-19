@@ -26,7 +26,7 @@ export const experiments: Experiment[] = [
       'Lua scripting, sandboxed',
       'Entity component system with sparse sets',
       'Rigid body physics: rolling, tumbling, friction, stacking',
-      'Shadow mapping, textures and instanced rendering',
+      'Shadow mapping, glow, particles and instanced rendering',
       'Sound mixer and synthesised effects',
       'Browser version with WebAssembly and WebGL 2'
     ],
@@ -38,7 +38,7 @@ export const experiments: Experiment[] = [
       { src: '/lab/kiln/editor.webp', caption: 'the editor: scene tree, viewport, inspector and files' },
       { src: '/lab/kiln/script.webp', caption: 'writing game logic in lua, right inside the editor' },
       { src: '/lab/kiln/coins.webp', caption: 'coins: a sample game made only with lua scripts' },
-      { src: '/lab/kiln/sandbox.webp', caption: 'sandbox: just physics, throw balls at the wall' },
+      { src: '/lab/kiln/sandbox.webp', caption: 'sandbox: just physics, throw balls at the wall and watch it burst' },
       { src: '/lab/kiln/level2.webp', caption: 'marble: a small game with three levels' },
     ],
     learning: [
