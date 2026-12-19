@@ -18,29 +18,30 @@ export const experiments: Experiment[] = [
   {
     id: 'kiln',
     title: 'Kiln',
-    description: 'A small 3D game engine written from scratch in C++, with a playable marble game on top. Own math, ECS, physics and renderer. A bot plays every level in the tests to prove they can be finished.',
+    description: 'A small 3D game engine with its own editor, written in C++. Build a scene, script it in Lua, press play and it runs right in the viewport. Own physics, ECS, renderer and sound mixer, with three sample games.',
     focus: [
+      'Editor with viewport, inspector, undo and play mode',
+      'Lua scripting, sandboxed',
       'Entity component system with sparse sets',
       'Rigid body physics: rolling, friction, stacking',
-      'Shadow mapping and instanced rendering',
-      'GLSL shaders that reload while the game runs',
-      'Fixed timestep with interpolated rendering',
-      'Levels as plain text files'
+      'Shadow mapping, textures and instanced rendering',
+      'Sound mixer and synthesised effects'
     ],
     status: 'BUILDING',
-    technologies: ['C++20', 'OpenGL', 'GLSL', 'SDL3', 'CMake'],
+    technologies: ['C++20', 'OpenGL', 'GLSL', 'Lua', 'SDL3', 'Dear ImGui'],
     link: 'https://github.com/Sukanth19/kiln',
     screenshots: [
-      { src: '/lab/kiln/level2.webp', caption: 'level 2: waiting for the ferry' },
-      { src: '/lab/kiln/level1.webp', caption: 'level 1: a jump and a pile of crates to knock over' },
-      { src: '/lab/kiln/level3.webp', caption: 'level 3: anything red sends you back to the start' },
-      { src: '/lab/kiln/title.webp', caption: 'title screen, with the bot playing in the background' },
+      { src: '/lab/kiln/editor.webp', caption: 'the editor: scene tree, viewport, inspector and files' },
+      { src: '/lab/kiln/script.webp', caption: 'writing game logic in lua, right inside the editor' },
+      { src: '/lab/kiln/coins.webp', caption: 'coins: a sample game made only with lua scripts' },
+      { src: '/lab/kiln/sandbox.webp', caption: 'sandbox: just physics, throw balls at the wall' },
+      { src: '/lab/kiln/level2.webp', caption: 'marble: a small game with three levels' },
     ],
     learning: [
       'Engine architecture patterns',
       'Data-oriented design',
       'Mathematics for 3D graphics',
-      'GPU pipeline understanding'
+      'Building tools, not just games'
     ]
   },
   {
