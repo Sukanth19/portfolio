@@ -7,8 +7,8 @@ export interface Technology {
 
 export const technologies: Technology[] = [
   // Languages
-  { name: 'C', category: 'Languages', usedIn: ['Graphics Engine', 'Systems Programming'] },
-  { name: 'C++', category: 'Languages', usedIn: ['Graphics Engine', 'Game Engine'] },
+  { name: 'C', category: 'Languages', usedIn: ['Systems Programming'] },
+  { name: 'C++', category: 'Languages', usedIn: ['Kiln'] },
   { name: 'Python', category: 'Languages', usedIn: ['Shoplifting Detection', 'jamr.io', 'Eidothea', 'A.D.H.D', 'RAG/AI'], experience: ['Internship'] },
   { name: 'JavaScript', category: 'Languages', usedIn: ['Typing Tester', 'Image to ASCII'] },
   { name: 'TypeScript', category: 'Languages', usedIn: ['jamr.io', 'A.D.H.D', 'Eidothea'] },

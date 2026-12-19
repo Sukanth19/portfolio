@@ -16,45 +16,31 @@ export interface Experiment {
 
 export const experiments: Experiment[] = [
   {
-    id: 'graphics-engine',
-    title: 'Graphics Engine',
-    description: 'Building a small graphics engine from scratch to understand rendering pipelines, transformations, and GPU concepts.',
+    id: 'kiln',
+    title: 'Kiln',
+    description: 'A small 3D game engine written from scratch in C++, with a playable marble game on top. Own math, ECS, physics and renderer. A bot plays every level in the tests to prove they can be finished.',
     focus: [
-      'Rendering pipeline architecture',
-      'Transformation matrices',
-      'Shader programming',
-      'Mesh and geometry handling',
-      'Camera systems',
-      'GPU programming concepts'
+      'Entity component system with sparse sets',
+      'Rigid body physics: rolling, friction, stacking',
+      'Shadow mapping and instanced rendering',
+      'GLSL shaders that reload while the game runs',
+      'Fixed timestep with interpolated rendering',
+      'Levels as plain text files'
     ],
     status: 'BUILDING',
-    technologies: ['C++', 'OpenGL', 'GLSL', 'Linear Algebra'],
-    learning: [
-      'Low-level graphics programming',
-      'Mathematics for 3D graphics',
-      'GPU pipeline understanding',
-      'Memory management in graphics contexts'
-    ]
-  },
-  {
-    id: 'game-engine',
-    title: 'Game Engine',
-    description: 'Experimental game engine exploring ECS architecture, scene systems, and core engine patterns.',
-    focus: [
-      'Entity Component System (ECS)',
-      'Scene management',
-      'Input handling systems',
-      'Physics integration',
-      'Rendering abstraction',
-      'Asset management pipeline'
+    technologies: ['C++20', 'OpenGL', 'GLSL', 'SDL3', 'CMake'],
+    link: 'https://github.com/Sukanth19/kiln',
+    screenshots: [
+      { src: '/lab/kiln/level2.webp', caption: 'level 2: waiting for the ferry' },
+      { src: '/lab/kiln/level1.webp', caption: 'level 1: a jump and a pile of crates to knock over' },
+      { src: '/lab/kiln/level3.webp', caption: 'level 3: anything red sends you back to the start' },
+      { src: '/lab/kiln/title.webp', caption: 'title screen, with the bot playing in the background' },
     ],
-    status: 'EXPERIMENT',
-    technologies: ['C++', 'Entity Component System', 'Game Architecture'],
     learning: [
       'Engine architecture patterns',
       'Data-oriented design',
-      'Systems programming',
-      'Performance optimization'
+      'Mathematics for 3D graphics',
+      'GPU pipeline understanding'
     ]
   },
   {
