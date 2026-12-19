@@ -10,6 +10,8 @@ export interface Experiment {
   diagram?: 'homelab' | 'cyberlab'
   /** Repo link, shown as a button in the popup (or opens directly if there's nothing to pop up) */
   link?: string
+  /** Where it runs in the browser, shown as the first button in the popup */
+  demo?: string
   /** Clicking the card opens a gallery of these */
   screenshots?: { src: string; caption: string }[]
 }
@@ -18,18 +20,20 @@ export const experiments: Experiment[] = [
   {
     id: 'kiln',
     title: 'Kiln',
-    description: 'A small 3D game engine with its own editor, written in C++. Build a scene, script it in Lua, press play and it runs right in the viewport. Own physics, ECS, renderer and sound mixer, with three sample games.',
+    description: 'A small 3D game engine with its own editor, written in C++. Build a scene, script it in Lua, press play and it runs right in the viewport. Own physics, ECS, renderer and sound mixer, with three sample games. It also runs in the browser.',
     focus: [
       'Editor with viewport, inspector, undo and play mode',
       'Lua scripting, sandboxed',
       'Entity component system with sparse sets',
       'Rigid body physics: rolling, friction, stacking',
       'Shadow mapping, textures and instanced rendering',
-      'Sound mixer and synthesised effects'
+      'Sound mixer and synthesised effects',
+      'Browser version with WebAssembly and WebGL 2'
     ],
     status: 'BUILDING',
     technologies: ['C++20', 'OpenGL', 'GLSL', 'Lua', 'SDL3', 'Dear ImGui'],
     link: 'https://github.com/Sukanth19/kiln',
+    demo: 'https://sukanth19.github.io/kiln/',
     screenshots: [
       { src: '/lab/kiln/editor.webp', caption: 'the editor: scene tree, viewport, inspector and files' },
       { src: '/lab/kiln/script.webp', caption: 'writing game logic in lua, right inside the editor' },

@@ -189,6 +189,16 @@ export function LabGrid({ experiments }: { experiments: Experiment[] }) {
                   {open.title}
                 </h2>
                 <p className="mt-3 max-w-2xl text-sm opacity-70">{open.description}</p>
+                {open.demo && (
+                  <a
+                    href={open.demo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mr-3 mt-4 inline-block rounded-full bg-[#D7FF3A] px-4 py-2 text-sm uppercase text-black transition-transform hover:-rotate-3"
+                  >
+                    try it live ↗
+                  </a>
+                )}
                 {open.link && (
                   <a
                     href={open.link}
