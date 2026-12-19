@@ -49,6 +49,29 @@ export const experiments: Experiment[] = [
     ]
   },
   {
+    id: 'evolution-arena',
+    title: 'Evolution Arena',
+    description: 'Design a species, release it into a petri dish and see if natural selection keeps it. Creatures pass on six traits with small mutations, so lineages drift and adapt. Plain JavaScript, no dependencies.',
+    focus: [
+      'Agent-based simulation',
+      'Heritable traits and mutation',
+      'Balancing an ecosystem so no species wins forever',
+      'Canvas rendering',
+      'Keeping the simulation separate from the UI'
+    ],
+    status: 'EXPERIMENT',
+    technologies: ['JavaScript', 'Canvas', 'HTML/CSS'],
+    link: 'https://github.com/Sukanth19/evolution-arena',
+    demo: 'https://sukanth19.github.io/evolution-arena/',
+    screenshots: [
+      { src: '/lab/evolution/dish.webp', caption: 'ecosystem mode: wild species competing for food in the dish' },
+    ],
+    learning: [
+      'Emergent behaviour from simple rules',
+      'Simulation design and balancing'
+    ]
+  },
+  {
     id: 'rag-local-ai',
     title: 'RAG / Local AI',
     description: 'Experimenting with local LLMs, embeddings, vector databases, and retrieval systems for document understanding.',

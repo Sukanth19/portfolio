@@ -10,16 +10,16 @@ export const technologies: Technology[] = [
   { name: 'C', category: 'Languages', usedIn: ['Systems Programming'] },
   { name: 'C++', category: 'Languages', usedIn: ['Kiln'] },
   { name: 'Python', category: 'Languages', usedIn: ['Shoplifting Detection', 'jamr.io', 'Eidothea', 'A.D.H.D', 'RAG/AI'], experience: ['Internship'] },
-  { name: 'JavaScript', category: 'Languages', usedIn: ['Typing Tester', 'Image to ASCII'] },
-  { name: 'TypeScript', category: 'Languages', usedIn: ['jamr.io', 'A.D.H.D', 'Eidothea'] },
-  { name: 'Kotlin', category: 'Languages', usedIn: ['Velto'] },
+  { name: 'JavaScript', category: 'Languages', usedIn: ['jamr.io', 'Evolution Arena', 'Typing Tester', 'Image to ASCII'] },
+  { name: 'TypeScript', category: 'Languages', usedIn: ['A.D.H.D', 'Eidothea'] },
+  { name: 'Kotlin', category: 'Languages', usedIn: ['Velto', 'Midas', 'pupdr'] },
   { name: 'Java', category: 'Languages', usedIn: [] },
   { name: 'C#', category: 'Languages', usedIn: ['Unity Projects'] },
   { name: 'Haskell', category: 'Languages', usedIn: [] },
 
   // Web
-  { name: 'React', category: 'Web', usedIn: ['jamr.io', 'A.D.H.D', 'Eidothea'] },
-  { name: 'Next.js', category: 'Web', usedIn: ['jamr.io', 'A.D.H.D', 'Eidothea'] },
+  { name: 'React', category: 'Web', usedIn: ['A.D.H.D', 'Eidothea'] },
+  { name: 'Next.js', category: 'Web', usedIn: ['A.D.H.D', 'Eidothea'] },
   { name: 'FastAPI', category: 'Web', usedIn: ['jamr.io', 'A.D.H.D', 'Eidothea'] },
   { name: 'Flask', category: 'Web', usedIn: ['Shoplifting Detection'] },
   { name: 'Laravel', category: 'Web', usedIn: [], experience: ['Internship'] },
@@ -28,11 +28,11 @@ export const technologies: Technology[] = [
   { name: 'HTML/CSS', category: 'Web', usedIn: ['All Web Projects'] },
 
   // Data/ML
-  { name: 'NumPy', category: 'Data/ML', usedIn: ['jamr.io', 'ML Projects'] },
+  { name: 'NumPy', category: 'Data/ML', usedIn: ['ML Projects'] },
   { name: 'Pandas', category: 'Data/ML', usedIn: ['Eidothea', 'Data Analysis'] },
   { name: 'Matplotlib', category: 'Data/ML', usedIn: ['Data Visualization'] },
   { name: 'Seaborn', category: 'Data/ML', usedIn: ['Data Visualization'] },
-  { name: 'scikit-learn', category: 'Data/ML', usedIn: ['jamr.io'] },
+  { name: 'scikit-learn', category: 'Data/ML', usedIn: [] },
   { name: 'PyTorch', category: 'Data/ML', usedIn: ['Shoplifting Detection'] },
   { name: 'OpenCV', category: 'Data/ML', usedIn: ['Shoplifting Detection'] },
 
@@ -42,7 +42,7 @@ export const technologies: Technology[] = [
   { name: 'MongoDB', category: 'Databases', usedIn: [] },
   { name: 'Supabase', category: 'Databases', usedIn: [] },
   { name: 'Firebase', category: 'Databases', usedIn: [] },
-  { name: 'Redis', category: 'Databases', usedIn: ['jamr.io', 'A.D.H.D'] },
+  { name: 'Redis', category: 'Databases', usedIn: [] },
 
   // Infrastructure
   { name: 'Linux', category: 'Infrastructure', usedIn: ['Home Lab', 'All Projects'], experience: ['Internship'] },

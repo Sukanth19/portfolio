@@ -118,7 +118,11 @@ export default function Home() {
             >
               <div className="flex items-start justify-between text-xs uppercase">
                 <span>{String(i + 1).padStart(2, '0')} / {p.status}</span>
-                <span className="text-3xl leading-none transition-transform duration-300 group-hover:rotate-45">↗</span>
+                {p.demo ?? p.github ? (
+                  <span className="text-3xl leading-none transition-transform duration-300 group-hover:rotate-45">↗</span>
+                ) : (
+                  <span>not public yet</span>
+                )}
               </div>
               <div>
                 <p className="mb-2 text-sm opacity-70 group-hover:opacity-100">{p.tagline}</p>
