@@ -61,6 +61,7 @@ export const projects: Project[] = [
     technology: ['C++20', 'OpenGL', 'Lua', 'SDL3', 'WebAssembly', 'GLSL', 'Dear ImGui'],
     features: [
       'Editor with a 3D viewport, inspector, undo, console and play mode',
+      'Prefabs and groups: build something once, place copies and change them all at once',
       'Lua scripting for game logic, written inside the editor',
       'Entity component system with sparse sets and generational handles',
       'Physics with rolling, friction, bouncing, stacking and triggers',

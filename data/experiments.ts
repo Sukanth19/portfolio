@@ -23,6 +23,7 @@ export const experiments: Experiment[] = [
     description: 'A small 3D game engine with its own editor, written in C++. Build a scene, script it in Lua, press play and it runs right in the viewport. Own physics, ECS, renderer and sound mixer, with three sample games. It also runs in the browser.',
     focus: [
       'Editor with viewport, inspector, undo and play mode',
+      'Prefabs: build something once, place copies, change them all at once',
       'Lua scripting, sandboxed',
       'Entity component system with sparse sets',
       'Rigid body physics: rolling, tumbling, friction, stacking',
@@ -37,6 +38,7 @@ export const experiments: Experiment[] = [
     screenshots: [
       { src: '/lab/kiln/editor.webp', caption: 'the editor: scene tree, viewport, inspector and files' },
       { src: '/lab/kiln/script.webp', caption: 'writing game logic in lua, right inside the editor' },
+      { src: '/lab/kiln/projects.webp', caption: 'the project list, with the sample games' },
       { src: '/lab/kiln/coins.webp', caption: 'coins: a sample game made only with lua scripts' },
       { src: '/lab/kiln/sandbox.webp', caption: 'sandbox: just physics, throw balls at the wall and watch it burst' },
       { src: '/lab/kiln/level2.webp', caption: 'marble: a small game with three levels' },
