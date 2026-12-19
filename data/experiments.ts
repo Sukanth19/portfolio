@@ -25,7 +25,7 @@ export const experiments: Experiment[] = [
       'Editor with viewport, inspector, undo and play mode',
       'Lua scripting, sandboxed',
       'Entity component system with sparse sets',
-      'Rigid body physics: rolling, friction, stacking',
+      'Rigid body physics: rolling, tumbling, friction, stacking',
       'Shadow mapping, textures and instanced rendering',
       'Sound mixer and synthesised effects',
       'Browser version with WebAssembly and WebGL 2'
